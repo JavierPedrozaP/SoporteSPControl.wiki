@@ -1,1 +1,1 @@
-Welcome to the SoporteSPControl wiki!
+Bienvenido al SoporteSPControl
