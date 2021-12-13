@@ -1,0 +1,1 @@
+Para contribuir al proyecto con nuevas ideas o comentarios se solicita que envíen sus ideas al correo electronico jslsoporte@jslsoluciones.com.mx.
